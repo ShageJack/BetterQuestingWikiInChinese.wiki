@@ -1,5 +1,5 @@
 全局:
-* [主页](https://github.com/ShageJack/BetterQuestingWikiInChinese)
+* [主页](https://github.com/ShageJack/BetterQuestingWikiInChinese/Wiki)
 * [导航](https://github.com/ShageJack/BetterQuestingWikiInChinese/Navigation)
 * [主题](https://github.com/ShageJack/BetterQuestingWikiInChinese/Themes)
 * [队伍](https://github.com/ShageJack/BetterQuestingWikiInChinese/Parties)
