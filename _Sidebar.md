@@ -21,7 +21,7 @@
 * 任务和奖励[WIP]
 * [原始编辑器](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Raw-NBT-&-JSON-Editor)
 * [物品，流体和实体](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Items,-Fluids-&-Entities)
-* [文本编辑器](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Text-Editor)
+* [文本编辑器](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/文本编辑器)
 
 链接:
 * [下载](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/下载)
