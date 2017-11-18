@@ -1,0 +1,5 @@
+![](https://farm6.staticflickr.com/5786/23138917164_cc99ae6804.jpg)
+
+欢迎来到BetterQuesting Wiki!
+
+Better Questing是一个为整合包作者制作的任务模组，是一个终极游戏内任务编辑工具，用于创建从小到一个TO-DO列表，大到大量的跨越多维度的主题故事线的任务。它也包含大量的功能以让开发者更大程度地发挥其目的与创造性。
