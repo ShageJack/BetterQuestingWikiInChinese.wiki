@@ -11,9 +11,9 @@
 
 物品和方块:
 * 快速开始指南[WIP]
-* [任务提交方块](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Object-Submission-Station)
+* [任务提交方块](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/事件提交方块)
 * [额外生命](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/额外生命)
-* [奖励箱](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Loot-Chests)
+* [奖励箱](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/奖励箱)
 
 高级编辑:
 * 任务线[WIP]
