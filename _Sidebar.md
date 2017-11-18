@@ -16,9 +16,9 @@
 * [奖励箱](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Loot-Chests)
 
 高级编辑:
-* 任务线
-* 任务实例
-* 任务和奖励
+* 任务线[WIP]
+* 任务实例[WIP]
+* 任务和奖励[WIP]
 * [原始编辑器](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Raw-NBT-&-JSON-Editor)
 * [物品，流体和实体](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Items,-Fluids-&-Entities)
 * [文本编辑器](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Text-Editor)
