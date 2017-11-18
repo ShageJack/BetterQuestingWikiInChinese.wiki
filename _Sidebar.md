@@ -4,9 +4,9 @@
 * [主题](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/主题)
 * [队伍](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Parties)
 * [指令](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/指令)
-* [导入](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Importing)
+* [导入](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/导入)
 * [本地化](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Localisation)
-* [材质](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Resources)
+* [材质](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/材质)
 * [疑难解答](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/FAQ)
 
 物品和方块:
@@ -19,7 +19,7 @@
 * 任务线[WIP]
 * 任务实例[WIP]
 * 任务和奖励[WIP]
-* [原始编辑器](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Raw-NBT-&-JSON-Editor)
+* [原始NBT&JSON数据编辑器](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/原始NBT&JSON数据编辑器)
 * [物品，流体和实体](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Items,-Fluids-&-Entities)
 * [文本编辑器](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/文本编辑器)
 
