@@ -5,7 +5,7 @@
 * [队伍](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Parties)
 * [指令](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/指令)
 * [导入](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/导入)
-* [本地化](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/Localisation)
+* [本地化](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/本地化)
 * [材质](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/材质)
 * [疑难解答](https://github.com/ShageJack/BetterQuestingWikiInChinese/wiki/FAQ)
 
